@@ -1,9 +1,7 @@
 package reparacion
 
-import "time"
-
 type Reparto struct {
-	citas map[time.Time]Cita
+	citasPorInicio map[int64]Cita
 }
 
 type SinHuecoError struct {
