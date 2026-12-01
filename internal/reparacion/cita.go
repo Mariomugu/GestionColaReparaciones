@@ -5,6 +5,6 @@ import "time"
 const DuracionMaximaCita = 3 * time.Hour
 
 type Cita struct {
-	llamada  Llamada
+	llamada  *Llamada
 	duracion time.Duration
 }
