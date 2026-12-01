@@ -1,6 +1,6 @@
 package reparacion
 
-type Urgencia int
+type Urgencia uint8
 
 const (
 	PuedeEsperar Urgencia = iota + 1
